@@ -63,7 +63,7 @@ v0.3.0 以降は現時点では方向性として扱います。
 
 # 現在地点
 
-## v0.0.1 — Walking Skeleton
+## [[v0.0.1 — Walking Skeleton]]
 
 完了。
 
@@ -88,7 +88,7 @@ CircleCI
 
 ---
 
-# v0.1.0 — Read-only MCP
+# [[v0.1.0 — Read‐only MCP]]
 
 完了。
 
@@ -723,7 +723,7 @@ npm run redmine:stop
 
 ---
 
-# v0.1.1 — Read-only Contract Alignment
+# [[v0.1.1 — Read‐only Contract Alignment]]
 
 次の実作業です。
 
